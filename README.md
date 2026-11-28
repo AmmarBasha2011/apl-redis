@@ -1,6 +1,6 @@
 # مكتبة redis للغة APL
 
-كلمات عربية للغة APL تلف redis, redis.asyncio, redis.asyncio.connection, redis.asyncio.maint_notifications, redis.background, redis.backoff, redis.cache, redis.client, redis.cluster, redis.commands, redis.commands.bf, redis.commands.core, redis.connection, redis.crc, redis.credentials, redis.data_structure, redis.driver_info, redis.event, redis.exceptions, redis.himport, redis.keyspace_notifications, redis.lock, redis.maint_notifications, redis.observability, redis.ocsp, redis.retry, redis.sentinel, redis.typing, redis.utils.
+كلمات عربية للغة APL تلف redis.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها redis، redis.asyncio، redis.asyncio.connection، redis.asyncio.maint_notifications، redis.background، redis.backoff، redis.cache، redis.client، redis.cluster، redis.commands، redis.commands.bf، redis.commands.core، redis.connection، redis.crc، redis.credentials، redis.data_structure، redis.driver_info، redis.event، redis.exceptions، redis.himport، redis.keyspace_notifications، redis.lock، redis.maint_notifications، redis.observability، redis.ocsp، redis.retry، redis.sentinel، redis.typing، redis.utils، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها redis، فلازم تكون متسطبة:
 
 ```
-pip install redis redis.asyncio redis.asyncio.connection redis.asyncio.maint_notifications redis.background redis.backoff redis.cache redis.client redis.cluster redis.commands redis.commands.bf redis.commands.core redis.connection redis.crc redis.credentials redis.data_structure redis.driver_info redis.event redis.exceptions redis.himport redis.keyspace_notifications redis.lock redis.maint_notifications redis.observability redis.ocsp redis.retry redis.sentinel redis.typing redis.utils
+pip install redis
 ```
 
 ## الكلمات اللي بتضيفها
@@ -2018,4 +2018,4 @@ pip install redis redis.asyncio redis.asyncio.connection redis.asyncio.maint_not
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي redis، redis.asyncio، redis.asyncio.connection، redis.asyncio.maint_notifications، redis.background، redis.backoff، redis.cache، redis.client، redis.cluster، redis.commands، redis.commands.bf، redis.commands.core، redis.connection، redis.crc، redis.credentials، redis.data_structure، redis.driver_info، redis.event، redis.exceptions، redis.himport، redis.keyspace_notifications، redis.lock، redis.maint_notifications، redis.observability، redis.ocsp، redis.retry، redis.sentinel، redis.typing، redis.utils، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي redis، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
